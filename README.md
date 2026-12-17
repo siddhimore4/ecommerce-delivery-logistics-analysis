@@ -1,25 +1,49 @@
 
 # E-commerce Delivery & Logistics Analysis
 
-An end-to-end data analytics project using Python
-and the Brazilian E-Commerce Public Dataset by Olist.
-
 ## Project Overview
 
-This project explores e-commerce order trends,
-delivery performance, geographic patterns and
-seller operations to identify business insights.
+An end-to-end data analytics project exploring
+e-commerce order trends, delivery performance,
+geographic patterns and seller operations using
+the Brazilian E-commerce Public Dataset by Olist.
 
-## Objectives
+## Business Problem
 
-- Analyse order trends.
+E-commerce businesses need visibility into order
+processing, delivery delays, seller performance
+and regional logistics operations.
+
+This project analyses historical order data to
+identify operational patterns and opportunities
+for improvement.
+
+## Project Objectives
+
+- Analyse e-commerce order trends.
 - Evaluate delivery performance.
-- Identify missing values and data inconsistencies.
-- Analyse geographic delivery performance.
-- Evaluate seller handover performance.
-- Develop actionable business recommendations.
+- Investigate missing and inconsistent data.
+- Compare delivery performance across states.
+- Analyse seller order volumes and handover timelines.
+- Generate actionable business recommendations.
 
-## Tools & Technologies
+## Dataset
+
+Source: Brazilian E-Commerce Public Dataset by Olist
+
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+The dataset includes:
+- Orders
+- Customers
+- Order items
+- Products
+- Sellers
+- Payments
+- Reviews
+- Geolocation
+
+## Technology Stack
 
 - Python
 - Pandas
@@ -27,48 +51,85 @@ seller operations to identify business insights.
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
+- Git and GitHub
 
-## Dataset
+## Project Workflow
 
-Brazilian E-Commerce Public Dataset by Olist.
-
-Dataset source:
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
-
-## Analysis Workflow
-
-1. Data ingestion
+1. Data collection and ingestion
 2. Data profiling
-3. Data quality audit
-4. Data cleaning and preparation
-5. Exploratory Data Analysis
-6. Business KPI analysis
-7. Geographic analysis
-8. Seller performance analysis
+3. Missing-value and duplicate analysis
+4. Timestamp validation
+5. Data dictionary creation
+6. Data preparation
+7. Exploratory Data Analysis
+8. Business KPI analysis
+9. Geographic delivery analysis
+10. Seller performance analysis
 
-## Key Deliverables
+## Key Business Metrics
 
-- Data Quality Audit
-- Data Dictionary
-- Business KPI Report
-- Monthly Order Analysis
-- Geographic Delivery Analysis
-- Seller Performance Analysis
-- Business Insights Report
+- Total orders
+- Delivered order share
+- Average delivery duration
+- Median delivery duration
+- Late delivery rate
+- Monthly order volume
+- Geographic delivery performance
+- Seller handover performance
 
 ## Project Structure
 
-- data/ – Raw and processed datasets
-- notebooks/ – Jupyter analysis
-- reports/ – Reports, KPIs and visualizations
-- src/ – Supporting Python scripts
+Ecommerce-Delivery-Logistics-Analysis/
+│
+├── data/
+│   ├── raw/
+│   ├── interim/
+│   └── processed/
+│
+├── notebooks/
+│   └── 01_initial_eda.ipynb
+│
+├── src/
+│
+├── reports/
+│   ├── figures/
+│   ├── data_dictionary.csv
+│   ├── business_kpi_report.csv
+│   ├── final_business_kpis.csv
+│   ├── business_insights_report.md
+│   ├── monthly_order_summary.csv
+│   ├── state_delivery_analysis.csv
+│   └── seller_performance_analysis.csv
+│
+├── README.md
+└── requirements.txt
+
+## Data Quality Considerations
+
+The analysis identified missing timestamps
+and unusual timestamp sequences.
+
+These records were investigated using data-quality
+flags. Original source records were preserved.
+
+Business metrics are calculated using records
+with the required valid timestamps.
+
+## Business Recommendations
+
+- Monitor late-delivery trends by region.
+- Investigate unusual order-processing timelines.
+- Monitor seller handover compliance.
+- Compare estimated and actual delivery dates.
+- Establish regular logistics performance reporting.
 
 ## Future Scope
 
-- Interactive Power BI dashboard
-- Advanced SQL analysis
-- Delivery delay analysis
-- Predictive analytics
+- Develop an interactive Power BI dashboard.
+- Perform advanced SQL analysis.
+- Build delivery delay segmentation.
+- Investigate customer satisfaction and reviews.
+- Develop predictive delivery-delay models.
 
 ## Author
 
@@ -78,5 +139,6 @@ Computer Engineering Graduate | Aspiring Data Analyst
 
 ## Disclaimer
 
-This project is for educational and portfolio purposes.
-The findings are descriptive and do not establish causation.
+This project is intended for educational and
+portfolio purposes. Findings are descriptive
+and do not independently establish causation.

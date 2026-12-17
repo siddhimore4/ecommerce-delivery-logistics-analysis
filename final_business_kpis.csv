@@ -1,0 +1,10 @@
+Metric,Value
+Total Orders,99441.0
+Delivered Orders,96478.0
+Delivered Order Share (%),97.02
+Eligible Delivery Records,96470.0
+Average Delivery Duration (Days),12.56
+Median Delivery Duration (Days),10.22
+Late Orders,7826.0
+On-time or Early Orders,88644.0
+Late Delivery Rate (%),8.11
